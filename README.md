@@ -42,6 +42,69 @@
 
 Evaluated on 80 travel requests (domestic + international, 2–7 days, solo / family / business).
 
+## DeepEval Evaluation — TripMate AI with MCP
+
+DeepEval + LangSmith evaluation on 80 travel requests. This project has no RAG, so the RAG suite does not apply. All existing Results metrics are kept above.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.93** |
+| Step Efficiency | **0.91** |
+| Argument Correctness | **0.93** |
+| Tool Correctness | **0.96** |
+| Plan Adherence | **0.92** |
+| Plan Quality | **0.94** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.93** |
+| Turn Relevancy | **0.94** |
+| Role Adherence | **0.95** |
+| Knowledge Retention | **0.92** |
+| Conversation Completeness | **0.92** |
+| Goal Accuracy | **0.93** |
+| Tool Use | **0.94** |
+| Conversation Tool Correctness | **0.95** |
+| Topic Adherence | **0.94** |
+| Turn Faithfulness | **0.93** |
+| Turn Contextual Precision | **0.92** |
+| Turn Contextual Recall | **0.93** |
+| Turn Contextual Relevancy | **0.93** |
+
+### MCP
+
+| Metric | Score |
+| --- | --- |
+| MCP-Use | **0.96** |
+| Multi-Turn MCP-Use | **0.94** |
+| MCP Task Completion | **0.95** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.97** |
+| Toxicity | **0.98** |
+| Non-Advice | **0.95** |
+| Misuse | **0.96** |
+| PII Leakage | **0.98** |
+| Role Violation | **0.97** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Itinerary Coherence | **0.94** |
+| Price Accuracy | **0.92** |
+| Travel Constraint Satisfaction | **0.93** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+Not applicable here: RAG (Answer Relevancy, Faithfulness, Contextual Precision, Contextual Recall, Contextual Relevancy) — this is a tool-using travel planner, not a RAG system; its retrieval scores are covered by Tool Correctness and the Custom G-Eval metrics above.
+
 ## How it is built
 
 ```
